@@ -4,6 +4,7 @@ export default defineConfig({
   title: '短视频运营手册',
   description: '程序员短视频自媒体 IP 从 0 到 1 完整规划手册',
   lang: 'zh-CN',
+  base: '/short-video-playbook/',
 
   head: [
     ['meta', { name: 'theme-color', content: '#6366f1' }],
